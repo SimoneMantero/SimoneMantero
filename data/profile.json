@@ -110,10 +110,10 @@
       "icon": "langchain"
     },
     {
-      "name": "OpenAI",
-      "mono": "AI",
-      "color": "#10A37F",
-      "icon": "openai"
+      "name": "Claude",
+      "mono": "CL",
+      "color": "#D97757",
+      "icon": "claude"
     },
     {
       "name": "Optuna",
