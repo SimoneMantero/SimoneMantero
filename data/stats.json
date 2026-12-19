@@ -1,8 +1,8 @@
 {
  "updated": "2026-12-19",
  "commits": 30,
- "contributions": 44,
- "year_contributions": 23,
+ "contributions": 45,
+ "year_contributions": 24,
  "days": [
   {
    "date": "2025-12-14",
@@ -821,13 +821,13 @@
   },
   {
    "date": "2026-05-26",
-   "contributionCount": 0,
-   "contributionLevel": "NONE"
+   "contributionCount": 2,
+   "contributionLevel": "FIRST_QUARTILE"
   },
   {
    "date": "2026-05-27",
-   "contributionCount": 6,
-   "contributionLevel": "THIRD_QUARTILE"
+   "contributionCount": 4,
+   "contributionLevel": "SECOND_QUARTILE"
   },
   {
    "date": "2026-05-28",
@@ -1856,8 +1856,8 @@
   },
   {
    "date": "2026-12-19",
-   "contributionCount": 0,
-   "contributionLevel": "NONE"
+   "contributionCount": 1,
+   "contributionLevel": "FIRST_QUARTILE"
   }
  ],
  "repos": [
@@ -2174,6 +2174,27 @@
       "node": {
        "name": "Jupyter Notebook",
        "color": "#DA5B0B"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "SimoneMantero",
+   "description": "Profile README made of squares",
+   "url": "https://github.com/SimoneMantero/SimoneMantero",
+   "stargazerCount": 0,
+   "primaryLanguage": {
+    "name": "Python",
+    "color": "#3572A5"
+   },
+   "languages": {
+    "edges": [
+     {
+      "size": 28764,
+      "node": {
+       "name": "Python",
+       "color": "#3572A5"
       }
      }
     ]
