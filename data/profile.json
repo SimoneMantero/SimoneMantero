@@ -1,0 +1,187 @@
+{
+  "login": "SimoneMantero",
+  "first_name": "SIMONE",
+  "last_name": "MANTERO",
+  "tagline": "Machine Learning Engineer · MSc Data Science @ Sapienza",
+  "location": "Rome, Italy",
+  "log": [
+    {
+      "msg": "ML Engineer @ Reply: LIS recognition, error 56.5% -> 8.5%",
+      "when": "now"
+    },
+    {
+      "msg": "federated graph learning for fraud detection, Fraud-F1 0.78 vs 0.62-0.69",
+      "when": "Jun 2026"
+    },
+    {
+      "msg": "AI & Data Consultant @ Accenture: helped ship a RAG assistant for PagoPA",
+      "when": "Oct 2025"
+    },
+    {
+      "msg": "deployed OpenAI Whisper as a serverless speech-to-text API on AWS",
+      "when": "2025"
+    },
+    {
+      "msg": "started MSc Data Science at Sapienza University of Rome",
+      "when": "2024"
+    },
+    {
+      "msg": "init: BSc Management Statistics, Sapienza",
+      "when": "2021"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "mono": "PY",
+      "color": "#4B8BBE",
+      "icon": "python"
+    },
+    {
+      "name": "SQL",
+      "mono": "SQL",
+      "color": "#E38C00",
+      "icon": "sql"
+    },
+    {
+      "name": "pandas",
+      "mono": "PD",
+      "color": "#8C7BE0",
+      "icon": "pandas"
+    },
+    {
+      "name": "NumPy",
+      "mono": "NP",
+      "color": "#4DABCF",
+      "icon": "numpy"
+    },
+    {
+      "name": "scikit-learn",
+      "mono": "SK",
+      "color": "#F7931E",
+      "icon": "scikitlearn"
+    },
+    {
+      "name": "PyTorch",
+      "mono": "PT",
+      "color": "#EE4C2C",
+      "icon": "pytorch"
+    },
+    {
+      "name": "PyG",
+      "mono": "PYG",
+      "color": "#9B7BEA",
+      "icon": "pyg"
+    },
+    {
+      "name": "Jupyter",
+      "mono": "JU",
+      "color": "#F37626",
+      "icon": "jupyter"
+    },
+    {
+      "name": "AWS",
+      "mono": "AWS",
+      "color": "#FF9900",
+      "icon": "amazonwebservices"
+    },
+    {
+      "name": "Docker",
+      "mono": "DK",
+      "color": "#2496ED",
+      "icon": "docker"
+    },
+    {
+      "name": "Git",
+      "mono": "GIT",
+      "color": "#F05032",
+      "icon": "git"
+    },
+    {
+      "name": "GitLab",
+      "mono": "GL",
+      "color": "#FC6D26",
+      "icon": "gitlab"
+    },
+    {
+      "name": "LangChain",
+      "mono": "LC",
+      "color": "#2FA58A",
+      "icon": "langchain"
+    },
+    {
+      "name": "OpenAI",
+      "mono": "AI",
+      "color": "#10A37F",
+      "icon": "openai"
+    },
+    {
+      "name": "Optuna",
+      "mono": "OP",
+      "color": "#5A8BE0",
+      "icon": "optuna"
+    },
+    {
+      "name": "MediaPipe",
+      "mono": "MP",
+      "color": "#00A6B8",
+      "icon": "mediapipe"
+    }
+  ],
+  "projects": [
+    {
+      "repo": "FedGNN-Fraud",
+      "desc": "Federated graph learning for fraud detection: GraphSAGE, FedSAGE+ and FedStruct across heterogeneous clients. Fraud-F1 0.78.",
+      "tags": [
+        "PyTorch",
+        "Optuna",
+        "GNN"
+      ]
+    },
+    {
+      "repo": "cloud-computing-project",
+      "desc": "OpenAI Whisper as a serverless speech-to-text REST API on AWS, with job tracking and secure download links.",
+      "tags": [
+        "Lambda",
+        "S3",
+        "DynamoDB",
+        "Docker"
+      ]
+    },
+    {
+      "repo": "big-data-prog",
+      "desc": "Forecasting regional employment and unemployment in Italy from ISTAT, NEET and GDP data, turned into policy insights.",
+      "tags": [
+        "pandas",
+        "scikit-learn",
+        "OLS"
+      ]
+    },
+    {
+      "repo": "urban_heat_island_analysis_rome",
+      "desc": "Predicts land surface temperature over Rome at 30 m resolution from multi-source satellite imagery.",
+      "tags": [
+        "LightGBM",
+        "satellite",
+        "geo"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/simo-m15",
+      "color": "#0A66C2"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/SimoneMantero",
+      "color": "#8B949E"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:simonelavoro20011@gmail.com",
+      "color": "#E5484D"
+    }
+  ]
+}
