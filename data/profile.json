@@ -80,12 +80,6 @@
       "icon": "pyg"
     },
     {
-      "name": "Jupyter",
-      "mono": "JU",
-      "color": "#F37626",
-      "icon": "jupyter"
-    },
-    {
       "name": "AWS",
       "mono": "AWS",
       "color": "#FF9900",
@@ -110,12 +104,6 @@
       "icon": "git"
     },
     {
-      "name": "GitLab",
-      "mono": "GL",
-      "color": "#FC6D26",
-      "icon": "gitlab"
-    },
-    {
       "name": "LangChain",
       "mono": "LC",
       "color": "#2FA58A",
@@ -132,12 +120,6 @@
       "mono": "CL",
       "color": "#D97757",
       "icon": "claude"
-    },
-    {
-      "name": "Optuna",
-      "mono": "OP",
-      "color": "#5A8BE0",
-      "icon": "optuna"
     },
     {
       "name": "MediaPipe",
