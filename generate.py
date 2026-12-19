@@ -339,9 +339,13 @@ def stack(p, theme):
     svg = Svg(W, 72 + rows * (tile + gap) + 14, theme)
     svg.frame()
     svg.header(28, 40, "stack", f'ls ~/stack | wc -l <tspan fill="{t["accent"]}">{len(items)}</tspan>')
-    x0 = (W - (per_row * tile + (per_row - 1) * gap)) / 2
+    def row_x0(i):
+        # the last row may be shorter: centre it
+        n = min(per_row, len(items) - (i // per_row) * per_row)
+        return (W - (n * tile + (n - 1) * gap)) / 2
+
     for i, it in enumerate(items):
-        cx = x0 + (i % per_row) * (tile + gap)
+        cx = row_x0(i) + (i % per_row) * (tile + gap)
         cy = 62 + (i // per_row) * (tile + gap)
         d = 0.25 + i * 0.09
         svg.raw(f'<rect x="{cx}" y="{cy}" width="{tile}" height="{tile}" rx="10" fill="{t["faint"]}" '

@@ -44,6 +44,12 @@
       "icon": "sql"
     },
     {
+      "name": "Neo4j",
+      "mono": "N4J",
+      "color": "#018BFF",
+      "icon": "neo4j"
+    },
+    {
       "name": "pandas",
       "mono": "PD",
       "color": "#8C7BE0",
@@ -92,6 +98,12 @@
       "icon": "docker"
     },
     {
+      "name": "Kubernetes",
+      "mono": "K8S",
+      "color": "#326CE5",
+      "icon": "kubernetes"
+    },
+    {
       "name": "Git",
       "mono": "GIT",
       "color": "#F05032",
@@ -108,6 +120,12 @@
       "mono": "LC",
       "color": "#2FA58A",
       "icon": "langchain"
+    },
+    {
+      "name": "LangGraph",
+      "mono": "LG",
+      "color": "#6FCFB4",
+      "icon": "langgraph"
     },
     {
       "name": "Claude",
