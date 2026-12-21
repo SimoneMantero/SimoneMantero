@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20",
- "commits": 35,
- "contributions": 50,
- "year_contributions": 29,
+ "updated": "2026-12-21",
+ "commits": 36,
+ "contributions": 52,
+ "year_contributions": 31,
  "days": [
   {
    "date": "2025-12-21",
@@ -1828,6 +1828,11 @@
    "date": "2026-12-20",
    "contributionCount": 0,
    "contributionLevel": "NONE"
+  },
+  {
+   "date": "2026-12-21",
+   "contributionCount": 2,
+   "contributionLevel": "FIRST_QUARTILE"
   }
  ],
  "repos": [
@@ -2168,6 +2173,16 @@
       }
      }
     ]
+   }
+  },
+  {
+   "name": "lis-cslr-showcase",
+   "description": "Research prototype for continuous recognition of Italian Sign Language (LIS). Source code is private.",
+   "url": "https://github.com/SimoneMantero/lis-cslr-showcase",
+   "stargazerCount": 0,
+   "primaryLanguage": null,
+   "languages": {
+    "edges": []
    }
   }
  ]
